@@ -205,8 +205,15 @@ abbrevs:
     global: true
     context: '^git\s'
 
+  # temporarily
   - name: git commit
     abbr: c
+    snippet: commit -t <(printf '%s' "[FIREFOX HISTORY] Add domains")
+    global: true
+    context: '^git\s'
+
+  - name: git commit
+    abbr: cc # temporarily
     snippet: commit -t <(printf '%s' "{}")
     global: true
     context: '^git\s'
