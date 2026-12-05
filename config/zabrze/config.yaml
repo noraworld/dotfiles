@@ -406,6 +406,7 @@ abbrevs:
     snippet: --sincere --sincere-force-retry
     global: true
     context: '^trailblazer\s'
+    if: 'grep -q "Raspberry Pi" /proc/device-tree/model 2>/dev/null'
 
   - name: unlock youtube
     abbr: y
