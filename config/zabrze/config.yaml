@@ -434,6 +434,11 @@ abbrevs:
     context: '^trailblazer\s'
     if: 'grep -q "Raspberry Pi" /proc/device-tree/model 2>/dev/null'
 
+  - name: quotarget
+    abbr: q
+    snippet: quotarget --cache-only --debug --timeframe now --service
+    if: 'grep -q "Raspberry Pi" /proc/device-tree/model 2>/dev/null'
+
 
 
   - name: GNU getopt for macOS
