@@ -440,6 +440,11 @@ abbrevs:
     snippet: quotarget --cache-only --debug --timeframe now --service
     if: 'grep -q "Raspberry Pi" /proc/device-tree/model 2>/dev/null'
 
+  - name: todo-cache
+    abbr: todo
+    snippet: todo-cache --cache-only --debug --past 0 --repo noraworld/reserved-diary
+    if: 'grep -q "Raspberry Pi" /proc/device-tree/model 2>/dev/null'
+
 
 
   - name: GNU getopt for macOS
