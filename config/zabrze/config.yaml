@@ -163,6 +163,11 @@ abbrevs:
     snippet: watch -t
     global: true
 
+  - name: aws
+    abbr: aws
+    snippet: aws --profile
+    global: true
+
 
 
   # deprecated
