@@ -36,7 +36,7 @@ function __git_auto_execute() {
   # Fetch, create a last update file, and return if a last update file does not exist
   if [ ! -f $_last_update_file ]; then
     __git_auto_fetch
-    __git_deletable_branches
+    # __git_deletable_branches
     (echo $EPOCHREALTIME > $_last_update_file &)
 
     return
@@ -46,7 +46,7 @@ function __git_auto_execute() {
 
   if [ $_git_fetch_duration -ge $GIT_FETCH_PERIOD_THRESHOLD ]; then
     __git_auto_fetch
-    __git_deletable_branches
+    # __git_deletable_branches
     (echo $EPOCHREALTIME > $_last_update_file &)
   fi
 }
@@ -55,6 +55,10 @@ function __git_auto_fetch() {
   (git fetch > /dev/null 2>&1 &)
 }
 
+# DISABLED:
+#   It doesn't work well with the worktree, and depending on the project, we sometimes keep local branches even after
+#   merging, so it's annoying to see it pop up regularly. Please make sure that the section where this function is
+#   called is commented out.
 function __git_deletable_branches() {
   deletable_branches=$(git branch --merged | grep -v \* | grep -v "^\s*main\|master\|develop$")
 
