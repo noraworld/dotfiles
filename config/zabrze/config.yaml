@@ -403,7 +403,7 @@ abbrevs:
 
   - name: trailblazer
     abbr: t
-    snippet: trailblazer --quotarget-force-retry
+    snippet: trailblazer --cancel-if-already-unlocked --quotarget-force-retry
     if: 'grep -q "Raspberry Pi" /proc/device-tree/model 2>/dev/null'
 
   - name: trailblazer with sincere
@@ -415,22 +415,22 @@ abbrevs:
 
   - name: unlock youtube
     abbr: y
-    snippet: trailblazer --quotarget-force-retry youtube
+    snippet: trailblazer --cancel-if-already-unlocked --quotarget-force-retry youtube
     if: 'grep -q "Raspberry Pi" /proc/device-tree/model 2>/dev/null'
 
   - name: unlock youtube-music
     abbr: m
-    snippet: trailblazer --quotarget-force-retry youtube-music
+    snippet: trailblazer --cancel-if-already-unlocked --quotarget-force-retry youtube-music
     if: 'grep -q "Raspberry Pi" /proc/device-tree/model 2>/dev/null'
 
   - name: unlock chime
     abbr: ch
-    snippet: trailblazer --quotarget-force-retry chime
+    snippet: trailblazer --cancel-if-already-unlocked --quotarget-force-retry chime
     if: 'grep -q "Raspberry Pi" /proc/device-tree/model 2>/dev/null'
 
   - name: unlock chime
     abbr: gm
-    snippet: trailblazer --quotarget-force-retry chime
+    snippet: trailblazer --cancel-if-already-unlocked --quotarget-force-retry chime
     if: 'grep -q "Raspberry Pi" /proc/device-tree/model 2>/dev/null'
 
   - name: trailblazer all
