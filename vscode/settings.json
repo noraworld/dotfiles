@@ -306,5 +306,6 @@
         "editor.findMatchBorder": "#ffffff",
         "editor.findMatchBackground": "#ae00ff"
     },
-    "explorer.confirmPasteNative": false
+    "explorer.confirmPasteNative": false,
+    "window.commandCenter": false
 }
