@@ -423,6 +423,11 @@ abbrevs:
     snippet: trailblazer --cancel-if-already-unlocked --quotarget-force-retry youtube-music
     if: 'grep -q "Raspberry Pi" /proc/device-tree/model 2>/dev/null'
 
+  - name: unlock youtube-music-persistent
+    abbr: mp
+    snippet: trailblazer --cancel-if-already-unlocked --quotarget-force-retry youtube-music-persistent
+    if: 'grep -q "Raspberry Pi" /proc/device-tree/model 2>/dev/null'
+
   - name: unlock chime
     abbr: ch
     snippet: trailblazer --cancel-if-already-unlocked --quotarget-force-retry chime
