@@ -152,6 +152,10 @@ link_file_or_directory $PWD/zsh           $HOME/.zsh
 [ -d "$HOME/.bundle" ] || mkdir $HOME/.bundle
 link_file_or_directory $PWD/bundle/config $HOME/.bundle/config
 
+# link AI agent instructions
+mkdir -p "$HOME/.codex"
+link_file_or_directory "$PWD/ai/AGENTS.md" "$HOME/.codex/AGENTS.md"
+
 # link VS Code preferences
 # TODO: this depends on macOS, so support for Linux
 for src_path in ${PWD}/vscode/*
