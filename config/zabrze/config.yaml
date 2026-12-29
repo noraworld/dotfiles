@@ -160,7 +160,7 @@ abbrevs:
 
   - name: watch
     abbr: watch
-    snippet: watch -t
+    snippet: watch -d -n 0.4 -t
     global: true
 
   - name: aws
