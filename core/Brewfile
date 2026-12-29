@@ -178,6 +178,8 @@ cask "1password"
 cask "bartender"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
+# Web browser
+cask "firefox"
 # Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
 # Hack patched with Nerd Fonts developer icons
