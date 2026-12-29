@@ -112,6 +112,8 @@ brew "libiconv", link: true
 brew "libmagic"
 # C library for the arithmetic of high precision complex numbers
 brew "libmpc"
+# Postgres C API library
+brew "libpq"
 # YAML Parser
 brew "libyaml"
 # Clone of ls with colorful output, file type icons, and more
@@ -136,6 +138,8 @@ brew "pandoc"
 brew "peco"
 # Execute binaries from Python packages in isolated environments
 brew "pipx"
+# Framework for managing multi-language pre-commit hooks
+brew "pre-commit"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.11"
 # Tool Command Language
@@ -164,6 +168,8 @@ brew "v8"
 brew "watch"
 # Watch files and take action when they change
 brew "watchman"
+# Generate your Xcode project from a spec file and your folder structure
+brew "xcodegen"
 # Fake keyboard/mouse input and window management for X
 brew "xdotool"
 # Password manager that keeps all passwords secure behind one password
@@ -188,6 +194,8 @@ cask "iterm2"
 cask "karabiner-elements"
 # Adaptive brightness for external displays
 cask "lunar"
+# Plugin for AWS CLI to start and end sessions that connect to managed instances
+cask "session-manager-plugin"
 # Open-source code editor
 cask "visual-studio-code"
 # Downloads music from playlists or channels
