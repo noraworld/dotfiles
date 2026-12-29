@@ -168,6 +168,11 @@ abbrevs:
     snippet: aws --profile
     global: true
 
+  - name: top
+    abbr: top
+    snippet: top -d 1
+    global: true
+
 
 
   # deprecated
