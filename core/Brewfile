@@ -113,7 +113,7 @@ brew "libmagic"
 # C library for the arithmetic of high precision complex numbers
 brew "libmpc"
 # Postgres C API library
-brew "libpq"
+brew "libpq", link: true
 # YAML Parser
 brew "libyaml"
 # Clone of ls with colorful output, file type icons, and more
