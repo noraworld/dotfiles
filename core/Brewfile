@@ -176,6 +176,8 @@ brew "xdotool"
 cask "1password"
 # Menu bar icon organiser
 cask "bartender"
+# Terminal-based AI coding assistant
+cask "claude-code"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
 # Web browser
